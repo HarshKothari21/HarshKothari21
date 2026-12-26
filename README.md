@@ -34,4 +34,4 @@ Looking to use my Bachelor of Computer Science with project skills and experienc
 - Sentiment Analysis
 - Detect outliers/Anomaly
 
-📬 How to reach me : [Email](harshkothari2112000@gmail.com) | [Linked In](https://www.linkedin.com/in/harsh-kothari21/) | [Medium](https://harshkothari21.medium.com/) | [Portfolio](https://harshkothari21.github.io/)
+📬 How to reach me : [Email](mailto:harshkothari2112000@gmail.com) | [Linked In](https://www.linkedin.com/in/harsh-kothari21/) | [Medium](https://harshkothari21.medium.com/) | [Portfolio](https://harshkothari21.github.io/)
